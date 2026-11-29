@@ -23,6 +23,7 @@ The learner reports a little previous exposure to English and elementary ability
 | 001 | Introductions and the verb *to be* | Completed | Practised personal introductions and affirmative forms of *to be* |
 | 002 | Questions, short answers, and negatives | Completed | Be-questions 5/5; short answers 5/5; do/does choice 5/5; negative mini-check 4/4; written role-play 6/6 |
 | 003 | Present Simple: habits and routines | Completed | Retrieval 5/5; multiple choice 5/5; sentence production 4/5; mini-check 3/3; reading 5/5; personal answers 5/5; question formation 5/5 |
+| 004 | Present Simple: adverbs of frequency | Completed | Multiple choice 5/5; translation 4/5; be + adverb correction 3/3; personal sentences 5/5; final mixed practice 5/5 |
 
 ## Diagnostic and achievement record
 | Assessment | Result | Record |
@@ -43,13 +44,18 @@ The learner reports a little previous exposure to English and elementary ability
 | Lesson 003 reading comprehension | 5/5 | Completed |
 | Lesson 003 personal routine answers | 5/5 | Completed |
 | Lesson 003 question formation | 5/5 | Completed |
+| Lesson 004 frequency adverb multiple choice | 5/5 | Completed |
+| Lesson 004 translation | 4/5 | Completed; one missing form of *be* corrected |
+| Lesson 004 be + frequency adverb correction | 3/3 | Completed |
+| Lesson 004 personal routine sentences | 5/5 | Completed |
+| Lesson 004 final mixed practice | 5/5 | Completed |
 
 These are results from specific exercises, not overall language-skill percentages or a formal CEFR certification.
 
 ## Skills matrix
 | Skill | Current evidence | Status |
 |---|---|---|
-| Grammar | Beginner-level controlled tasks: *to be*, questions, short answers, negatives, Present Simple | Partially assessed |
+| Grammar | Beginner-level controlled tasks: *to be*, questions, short answers, negatives, Present Simple, frequency adverbs | Partially assessed |
 | Vocabulary | Initial basic words and lesson vocabulary; Germany/German distinction practised | Partially assessed |
 | Reading | Short beginner texts with accurate factual answers | Partially assessed |
 | Writing | Short controlled sentences and answers; extended writing not assessed | Partially assessed |
@@ -64,17 +70,21 @@ Do not assign percentages to skills that have not been tested.
 - Successful controlled practice with questions, short answers, and negatives.
 - Accurate use of third-person singular forms such as *lives, works, drinks,* and *studies* in Lesson 003.
 - Accurate Do/Does question formation and reading comprehension in Lesson 003.
+- Correct placement of frequency adverbs with ordinary verbs and *am/is/are* in Lesson 004.
+- Correctly combined frequency adverbs with negatives and questions in the final written task.
 
 ## Focus areas
 - Third-person singular agreement: **he/she/it + -s/-es**.
 - **Do/Does** questions and **don't/doesn't + base verb**.
+- Frequency adverb placement: before ordinary verbs, after *am/is/are*.
+- Remember **am/is/are** before adjectives such as *tired, happy,* and *late*.
 - Vocabulary distinctions such as **Germany** (country) and **German** (language/nationality).
 - Spelling accuracy, especially **coffee**.
 - Distinguishing **like + verb-ing** from **want + to + base verb**.
 - Develop listening, spoken interaction, and pronunciation evidence through dedicated tasks.
 
 ## Next milestones
-1. Review Lesson 003 and practise adverbs of frequency with daily routines.
+1. Review Lessons 003–004 and practise daily routines with frequency adverbs.
 2. Complete a short original writing task.
 3. Begin dedicated General American listening, speaking, and pronunciation checks.
 4. Review A1 outcomes across relevant skills before confirming progression.
