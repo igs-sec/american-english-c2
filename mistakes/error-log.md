@@ -29,6 +29,12 @@
 - Explanation: Use doesn't with he/she/it. The main verb stays in the base form after doesn't.
 - Category: subject-auxiliary agreement / present simple negative.
 
+## 2026-11-29 — Lesson 003: country and language vocabulary
+- Original: I live in German.
+- Correction: I live in Germany.
+- Explanation: Germany is the country. German refers to the language, nationality, or an adjective.
+- Category: vocabulary distinction.
+
 ## Review prompt
 Complete from memory:
 1. I like ______ (watch) films.
@@ -37,5 +43,6 @@ Complete from memory:
 4. They want ______ (speak) English.
 5. He ______ (not/live) in America.
 6. She doesn't like ______ (coffee — spell correctly).
+7. I live in ______ (Germany or German?).
 
 Track only errors actually produced. No recurring pattern is assumed without further evidence.
