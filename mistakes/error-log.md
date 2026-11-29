@@ -35,6 +35,12 @@
 - Explanation: Germany is the country. German refers to the language, nationality, or an adjective.
 - Category: vocabulary distinction.
 
+## 2026-11-29 — Lesson 004: missing verb be
+- Original: I often tired in the evening.
+- Correction: I am often tired in the evening.
+- Explanation: Tired is an adjective; the sentence needs am/is/are. With be, the frequency adverb follows the verb.
+- Category: missing auxiliary / frequency adverb placement.
+
 ## Review prompt
 Complete from memory:
 1. I like ______ (watch) films.
@@ -44,5 +50,7 @@ Complete from memory:
 5. He ______ (not/live) in America.
 6. She doesn't like ______ (coffee — spell correctly).
 7. I live in ______ (Germany or German?).
+8. She is ______ happy (always — put in the correct place).
+9. I ______ tired in the evening (often — include the correct form of be).
 
 Track only errors actually produced. No recurring pattern is assumed without further evidence.
