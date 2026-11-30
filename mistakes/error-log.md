@@ -41,6 +41,14 @@
 - Explanation: Tired is an adjective; the sentence needs am/is/are. With be, the frequency adverb follows the verb.
 - Category: missing auxiliary / frequency adverb placement.
 
+## 2026-11-30 — Lesson 005: mixing 24-hour time with AM/PM
+- Original: I always finish work at 16:00 PM.
+- Correction: I always finish work at 4 PM. (Alternatively: at 16:00.)
+- Original: I go home at 16:10 PM.
+- Correction: I go home at 4:10 PM. (Alternatively: at 16:10.)
+- Explanation: Use either 24-hour notation (16:00, 16:10) or 12-hour notation with AM/PM (4 PM, 4:10 PM). Do not combine the two systems.
+- Category: time notation.
+
 ## Review prompt
 Complete from memory:
 1. I like ______ (watch) films.
@@ -52,5 +60,4 @@ Complete from memory:
 7. I live in ______ (Germany or German?).
 8. She is ______ happy (always — put in the correct place).
 9. I ______ tired in the evening (often — include the correct form of be).
-
-Track only errors actually produced. No recurring pattern is assumed without further evidence.
+10. Write 4 PM in 24-hour notation and 16:10 in 12-hour notation.
