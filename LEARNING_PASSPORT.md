@@ -10,7 +10,7 @@
 - **Explanation language:** Russian initially, with a gradual transition to English
 - **Daily study target:** 60 minutes
 - **Learning goals:** Communication, work, travel, and education
-- **Last recorded update:** 2026-11-29
+- **Last recorded update:** 2026-11-30
 
 Placement is provisional. Progression to the next CEFR stage requires an appropriate assessment; time spent or isolated exercise scores do not establish a CEFR level.
 
@@ -24,6 +24,7 @@ The learner reports a little previous exposure to English and elementary ability
 | 002 | Questions, short answers, and negatives | Completed | Be-questions 5/5; short answers 5/5; do/does choice 5/5; negative mini-check 4/4; written role-play 6/6 |
 | 003 | Present Simple: habits and routines | Completed | Retrieval 5/5; multiple choice 5/5; sentence production 4/5; mini-check 3/3; reading 5/5; personal answers 5/5; question formation 5/5 |
 | 004 | Present Simple: adverbs of frequency | Completed | Multiple choice 5/5; translation 4/5; be + adverb correction 3/3; personal sentences 5/5; final mixed practice 5/5 |
+| 005 | Daily routines and telling the time | Completed | Vocabulary/time 5/5; personal routine sentences 5/5; translation 5/5 acceptable; mixed check 5/5; final routine paragraph completed after correcting 24-hour/AM-PM notation |
 
 ## Diagnostic and achievement record
 | Assessment | Result | Record |
@@ -49,6 +50,11 @@ The learner reports a little previous exposure to English and elementary ability
 | Lesson 004 be + frequency adverb correction | 3/3 | Completed |
 | Lesson 004 personal routine sentences | 5/5 | Completed |
 | Lesson 004 final mixed practice | 5/5 | Completed |
+| Lesson 005 vocabulary and time multiple choice | 5/5 | Completed |
+| Lesson 005 personal routine sentences | 5/5 | Completed |
+| Lesson 005 translation | 5/5 acceptable | Completed |
+| Lesson 005 mixed grammar and time check | 5/5 | Completed |
+| Lesson 005 final routine paragraph | 9 sentences; two time-format corrections | Completed |
 
 These are results from specific exercises, not overall language-skill percentages or a formal CEFR certification.
 
@@ -56,9 +62,9 @@ These are results from specific exercises, not overall language-skill percentage
 | Skill | Current evidence | Status |
 |---|---|---|
 | Grammar | Beginner-level controlled tasks: *to be*, questions, short answers, negatives, Present Simple, frequency adverbs | Partially assessed |
-| Vocabulary | Initial basic words and lesson vocabulary; Germany/German distinction practised | Partially assessed |
+| Vocabulary | Initial basic words and lesson vocabulary, including daily routines and time expressions | Partially assessed |
 | Reading | Short beginner texts with accurate factual answers | Partially assessed |
-| Writing | Short controlled sentences and answers; extended writing not assessed | Partially assessed |
+| Writing | Short controlled sentences and a daily-routine paragraph; broader extended writing not assessed | Partially assessed |
 | Listening | No listening assessment recorded | Not Assessed |
 | Speaking | No spoken sample recorded; text responses do not count as speaking | Not Assessed |
 | Pronunciation | No audio sample or pronunciation assessment recorded | Not Assessed |
@@ -72,6 +78,9 @@ Do not assign percentages to skills that have not been tested.
 - Accurate Do/Does question formation and reading comprehension in Lesson 003.
 - Correct placement of frequency adverbs with ordinary verbs and *am/is/are* in Lesson 004.
 - Correctly combined frequency adverbs with negatives and questions in the final written task.
+- Correctly described a personal daily routine using time expressions and frequency adverbs.
+- Correctly distinguished *wake up / get up* and *go to bed / fall asleep* in written practice.
+- Corrected mixed 24-hour and 12-hour time notation after feedback.
 
 ## Focus areas
 - Third-person singular agreement: **he/she/it + -s/-es**.
@@ -81,11 +90,12 @@ Do not assign percentages to skills that have not been tested.
 - Vocabulary distinctions such as **Germany** (country) and **German** (language/nationality).
 - Spelling accuracy, especially **coffee**.
 - Distinguishing **like + verb-ing** from **want + to + base verb**.
+- Use either 24-hour time (16:00) or 12-hour time (4 PM), not a combination (16:00 PM).
 - Develop listening, spoken interaction, and pronunciation evidence through dedicated tasks.
 
 ## Next milestones
-1. Review Lessons 003–004 and practise daily routines with frequency adverbs.
-2. Complete a short original writing task.
+1. Review Lessons 003–005 and practise routines, frequency adverbs, and time expressions.
+2. Practise asking and answering questions about daily schedules.
 3. Begin dedicated General American listening, speaking, and pronunciation checks.
 4. Review A1 outcomes across relevant skills before confirming progression.
 
