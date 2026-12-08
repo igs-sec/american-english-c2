@@ -37,4 +37,9 @@ Default review intervals: 1, 3, 7, 14, and 30 days after learning.
 |---|---|---|---|---|---|
 | daily routine verbs; wake up/get up; go to bed/fall asleep; take a shower; clock times; AM/PM; noon/midnight; go home | 2026-12-01 | 2026-12-03 | 2026-12-07 | 2026-12-14 | 2026-12-30 |
 
+## Lesson 006 review — learned 2026-12-08
+| Material | +1 day | +3 days | +7 days | +14 days | +30 days |
+|---|---|---|---|---|---|
+| everyday conversation; work and free-time questions; Do/Does short answers; Present Simple; usually; read/reads spelling and forms | 2026-12-09 | 2026-12-11 | 2026-12-15 | 2026-12-22 | 2027-01-07 |
+
 Update review status only after retrieval practice. Move difficult items to shorter intervals and mastered items to longer intervals. Dates are planned, not completed reviews.
