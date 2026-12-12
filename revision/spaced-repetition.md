@@ -43,3 +43,11 @@ Default review intervals: 1, 3, 7, 14, and 30 days after learning.
 | everyday conversation; work and free-time questions; Do/Does short answers; Present Simple; usually; read/reads spelling and forms | 2026-12-09 | 2026-12-11 | 2026-12-15 | 2026-12-22 | 2027-01-07 |
 
 Update review status only after retrieval practice. Move difficult items to shorter intervals and mastered items to longer intervals. Dates are planned, not completed reviews.
+
+
+## Lesson 007 review — checkpoint recorded 2026-12-12
+| Material | +1 day | +3 days | +7 days | +14 days | +30 days |
+|---|---|---|---|---|---|
+| Follow-up questions and conversational chunks; Do/Does questions; work, colleagues, and lunch vocabulary; typed Present Simple role-play | 2026-12-13 | 2026-12-15 | 2026-12-19 | 2026-12-26 | 2027-01-11 |
+
+These are planned review dates only. Mark a review complete only after retrieval practice has actually been done.
