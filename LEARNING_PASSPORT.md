@@ -117,3 +117,20 @@ Do not assign percentages to skills that have not been tested.
 - [Curriculum](CURRICULUM.md)
 - [Error Log](mistakes/error-log.md)
 - [Spaced Repetition](revision/spaced-repetition.md)
+
+
+## Lesson 007 checkpoint — 2026-12-12 (in progress)
+**Topic:** Asking follow-up questions and maintaining an everyday conversation.
+
+- Do/Does multiple-choice: **5/5**.
+- Practised follow-up/conversation chunks: *Really?*, *What about you?*, *Why?*, *How often?*, *What kind?*, *That's interesting!*
+- Typed role-play topics: work as an auditor, preparing reports, working with numbers and financial reports, colleagues, and lunch habits.
+- Correct sentences observed:
+  - “I usually prepare reports.”
+  - “Yes, I do. I work with numbers and financial reports.”
+  - “My job is interesting but sometimes difficult.”
+  - “Some are friendly, but some are difficult to work with.”
+  - “I don't. I have lunch alone. What about you?”
+- Feedback included punctuation after an introductory phrase and avoiding redundant use of *usually* with *every day*.
+- **Status: In progress.** The final conversational turn and lesson-end check have not yet been completed.
+- All interaction recorded here was typed. This is not evidence of speaking, listening, or pronunciation ability; those skills remain **Not Assessed**.
