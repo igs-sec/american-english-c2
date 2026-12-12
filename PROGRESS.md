@@ -50,3 +50,19 @@ Scores above are exercise results, not overall skill percentages or a formal CEF
 
 ## Review schedule
 Use spaced review at 1, 3, 7, 14, and 30 days after learning new material. See revision/spaced-repetition.md.
+
+
+## Current lesson in progress
+- **Lesson 007 — Asking Follow-up Questions** (in progress; checkpoint recorded 2026-12-12).
+- Do/Does multiple-choice: **5/5**.
+- Practised conversational chunks: *Really?*, *What about you?*, *Why?*, *How often?*, *What kind?*, *That's interesting!*
+- Typed role-play: described work as an auditor, preparing reports, working with numbers and financial reports; discussed colleagues and lunch habits.
+- Correct and natural sentences demonstrated:
+  - “I usually prepare reports.”
+  - “Yes, I do. I work with numbers and financial reports.”
+  - “My job is interesting but sometimes difficult.”
+  - “Some are friendly, but some are difficult to work with.”
+  - “I don't. I have lunch alone. What about you?”
+- Minor style point: introductory phrase punctuation and avoiding redundant *usually* + *every day* in the same sentence were reviewed earlier in the lesson.
+- **Not completed:** final conversational response and end-of-lesson check are still pending.
+- Skill evidence remains text-based. Speaking, listening, and pronunciation are still **Not Assessed**.
